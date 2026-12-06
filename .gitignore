@@ -1,0 +1,9 @@
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.qcow2
+*.iso
+*.log
+secrets/
